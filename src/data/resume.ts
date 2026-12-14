@@ -10,7 +10,7 @@ export const profile = {
   phone: "+91 93072 84399",
   phoneHref: "tel:+919307284399",
   resumeUrl:
-    "https://drive.google.com/file/d/1-DlcRKVQVDF4hOSAV7Xl-xCYrDwbJn7I",
+    "https://drive.google.com/file/d/1swsvRqG7Wj4xnca7OyOzvGKEK95R_1LX/view",
   socials: [
     { label: "GitHub", href: "https://github.com/AshutoshAkkole" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/ashutosh-akkole/" },
